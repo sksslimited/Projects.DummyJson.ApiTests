@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="DummyJson.ApiTests.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path="../README.md" />
+  </Folder>
 </Solution>
